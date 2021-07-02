@@ -1,1 +1,1 @@
-Welcome to the skin-deep wiki!
+Nothing to see here.
